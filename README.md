@@ -37,10 +37,10 @@ On Windows the folder is usually `%appdata%\.minecraft\mods`. If you play throug
 
 ## Development
 
-- `.\gradlew.bat runClient` — launch the test client.
-- `.\gradlew.bat build` — build the remapped jar (the output is `build/libs/fabricatedspecs-1.0.0.jar`).
-- Loom **1.14.10** is used because Loom 1.19+ requires Java 25 to run Gradle, while the mod targets Java 21.
-- Mappings are official Mojang mappings (`loom.officialMojangMappings()`).
+Requires **Java 21**. The project uses Loom **1.14.10** because newer Loom versions need Java 25 to run Gradle, while the mod targets Java 21. Mappings are the official Mojang mappings.
+
+- `.\gradlew.bat runClient` — launch a development client.
+- `.\gradlew.bat build` — build the jar into `build/libs/`.
 
 ## How it works
 
@@ -92,10 +92,10 @@ MIT. Created by [werxsy](https://github.com/werxsy).
 
 ### Разработка
 
-- `.\gradlew.bat runClient` — запуск тестового клиента.
-- `.\gradlew.bat build` — сборка remapped-джара (результат в `build/libs/fabricatedspecs-1.0.0.jar`).
-- Используется Loom **1.14.10**, потому что Loom 1.19+ требует Java 25 для запуска Gradle, а мод компилируется под Java 21.
-- Маппинги — официальные Mojang (`loom.officialMojangMappings()`).
+Нужна **Java 21**. Проект использует Loom **1.14.10**: более новые версии Loom требуют Java 25 для запуска Gradle, а мод собирается под Java 21. Маппинги — официальные от Mojang.
+
+- `.\gradlew.bat runClient` — запуск клиента для разработки.
+- `.\gradlew.bat build` — сборка джара в `build/libs/`.
 
 ### Как это устроено
 
