@@ -1,0 +1,12 @@
+{
+	"required": true,
+	"package": "dev.fabricatedspecs.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"DebugEntryFpsMixin",
+		"DebugEntrySystemSpecsMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

@@ -1,0 +1,19 @@
+{
+	"key.category.fabricatedspecs.main": "Fabricated Specs",
+	"key.fabricatedspecs.open": "Открыть меню Fabricated Specs",
+	"fabricatedspecs.title": "Fabricated Specs",
+	"fabricatedspecs.enabled.on": "Подмена: ВКЛ",
+	"fabricatedspecs.enabled.off": "Подмена: ВЫКЛ",
+	"fabricatedspecs.dynamic.on": "Динамический FPS: ВКЛ",
+	"fabricatedspecs.dynamic.off": "Динамический FPS: ВЫКЛ",
+	"fabricatedspecs.fps": "FPS:",
+	"fabricatedspecs.fps.min": "Мин. FPS:",
+	"fabricatedspecs.fps.max": "Макс. FPS:",
+	"fabricatedspecs.cpu": "Процессор:",
+	"fabricatedspecs.gpu": "Видеокарта:",
+	"fabricatedspecs.hint.fps": "0 = реальный FPS",
+	"fabricatedspecs.hint.empty": "Пусто = реальное значение",
+	"fabricatedspecs.hint": "0/пусто = реальный FPS. Динамика: мин-макс",
+	"fabricatedspecs.save": "Сохранить",
+	"fabricatedspecs.reset": "Сбросить"
+}

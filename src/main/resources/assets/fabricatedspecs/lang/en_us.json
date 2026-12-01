@@ -1,0 +1,19 @@
+{
+	"key.category.fabricatedspecs.main": "Fabricated Specs",
+	"key.fabricatedspecs.open": "Open Fabricated Specs menu",
+	"fabricatedspecs.title": "Fabricated Specs",
+	"fabricatedspecs.enabled.on": "Fake data: ON",
+	"fabricatedspecs.enabled.off": "Fake data: OFF",
+	"fabricatedspecs.dynamic.on": "Dynamic FPS: ON",
+	"fabricatedspecs.dynamic.off": "Dynamic FPS: OFF",
+	"fabricatedspecs.fps": "FPS:",
+	"fabricatedspecs.fps.min": "Min FPS:",
+	"fabricatedspecs.fps.max": "Max FPS:",
+	"fabricatedspecs.cpu": "CPU:",
+	"fabricatedspecs.gpu": "GPU:",
+	"fabricatedspecs.hint.fps": "0 = real FPS",
+	"fabricatedspecs.hint.empty": "Empty = real value",
+	"fabricatedspecs.hint": "0/empty = real FPS. Dynamic = min-max range",
+	"fabricatedspecs.save": "Save & Close",
+	"fabricatedspecs.reset": "Reset"
+}

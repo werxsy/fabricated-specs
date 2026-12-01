@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "fabricatedspecs",
+	"version": "${version}",
+	"name": "Fabricated Specs",
+	"description": "Fakes the FPS, CPU and GPU values shown on the Minecraft F3 debug screen.",
+	"authors": [
+		"werxsy"
+	],
+	"license": "MIT",
+	"icon": "assets/fabricatedspecs/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.fabricatedspecs.FabricatedSpecsClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "fabricatedspecs.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
