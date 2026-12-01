@@ -19,13 +19,12 @@ Source code: https://github.com/werxsy/fabricated-specs
 
 ## Installation
 
-1. Build the mod:
-   ```powershell
-   .\gradlew.bat build
-   ```
-2. Copy `build\libs\fabricatedspecs-1.0.0.jar` into the `mods` folder of your profile.
-3. Make sure Fabric API is in the same folder.
+1. Install **Fabric Loader** for Minecraft **1.21.11**.
+2. Download **Fabric API** for 1.21.11 and put it into your `mods` folder.
+3. Download **Fabricated Specs** from CurseForge or Modrinth and put the jar into the same `mods` folder.
 4. Launch the game.
+
+On Windows the folder is usually `%appdata%\.minecraft\mods`. If you play through a launcher such as CurseForge, Prism or MultiMC, use the `mods` folder of that instance.
 
 ## Usage
 
@@ -39,7 +38,7 @@ Source code: https://github.com/werxsy/fabricated-specs
 ## Development
 
 - `.\gradlew.bat runClient` — launch the test client.
-- `.\gradlew.bat build` — build the remapped jar.
+- `.\gradlew.bat build` — build the remapped jar (the output is `build/libs/fabricatedspecs-1.0.0.jar`).
 - Loom **1.14.10** is used because Loom 1.19+ requires Java 25 to run Gradle, while the mod targets Java 21.
 - Mappings are official Mojang mappings (`loom.officialMojangMappings()`).
 
@@ -75,13 +74,12 @@ MIT. Created by [werxsy](https://github.com/werxsy).
 
 ### Установка
 
-1. Соберите мод:
-   ```powershell
-   .\gradlew.bat build
-   ```
-2. Скопируйте `build\libs\fabricatedspecs-1.0.0.jar` в папку `mods` вашего профиля.
-3. Убедитесь, что там же лежит Fabric API.
+1. Установите **Fabric Loader** для Minecraft **1.21.11**.
+2. Скачайте **Fabric API** для 1.21.11 и положите в папку `mods`.
+3. Скачайте **Fabricated Specs** на CurseForge или Modrinth и положите jar в ту же папку `mods`.
 4. Запустите игру.
+
+На Windows папка обычно находится по пути `%appdata%\.minecraft\mods`. Если играете через CurseForge, Prism или MultiMC — используйте папку `mods` соответствующего профиля.
 
 ### Использование
 
@@ -95,7 +93,7 @@ MIT. Created by [werxsy](https://github.com/werxsy).
 ### Разработка
 
 - `.\gradlew.bat runClient` — запуск тестового клиента.
-- `.\gradlew.bat build` — сборка remapped-джара.
+- `.\gradlew.bat build` — сборка remapped-джара (результат в `build/libs/fabricatedspecs-1.0.0.jar`).
 - Используется Loom **1.14.10**, потому что Loom 1.19+ требует Java 25 для запуска Gradle, а мод компилируется под Java 21.
 - Маппинги — официальные Mojang (`loom.officialMojangMappings()`).
 
