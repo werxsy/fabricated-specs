@@ -6,7 +6,7 @@ A client-side Fabric mod for Minecraft **1.21.11** that fakes the values shown o
 - **CPU** — processor name;
 - **GPU** — graphics card name (the renderer string).
 
-The fake values are shown only on your client — the server and other players still see the real ones (or rather, don't see them at all).
+The mod is client-side only. The fake values exist only on your screen: they are not sent to the server, and other players never see them.
 
 Source code: https://github.com/werxsy/fabricated-specs
 
@@ -61,7 +61,7 @@ MIT. Created by [werxsy](https://github.com/werxsy).
 - **CPU** — название процессора;
 - **GPU** — название видеокарты (строка renderer).
 
-Подмена работает только на вашем клиенте: другие игроки и сервер видят настоящие значения (точнее, не видят их вообще).
+Мод работает только на вашем клиенте. Подменённые значения существуют только на вашем экране: они не отправляются на сервер, и другие игроки их не видят.
 
 Исходный код: https://github.com/werxsy/fabricated-specs
 
