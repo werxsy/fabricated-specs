@@ -10,6 +10,8 @@ The mod is client-side only. The fake values exist only on your screen: they are
 
 Source code: https://github.com/werxsy/fabricated-specs
 
+Download: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fabricated-specs) · [GitHub Releases](https://github.com/werxsy/fabricated-specs/releases/latest)
+
 ## Requirements
 
 - Minecraft 1.21.11
@@ -21,7 +23,7 @@ Source code: https://github.com/werxsy/fabricated-specs
 
 1. Install **Fabric Loader** for Minecraft **1.21.11**.
 2. Download **Fabric API** for 1.21.11 and put it into your `mods` folder.
-3. Download **Fabricated Specs** from [GitHub Releases](https://github.com/werxsy/fabricated-specs/releases/latest), CurseForge or Modrinth and put the jar into the same `mods` folder.
+3. Download **Fabricated Specs** from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fabricated-specs) or [GitHub Releases](https://github.com/werxsy/fabricated-specs/releases/latest) and put the jar into the same `mods` folder.
 4. Launch the game.
 
 On Windows the folder is usually `%appdata%\.minecraft\mods`. If you play through a launcher such as CurseForge, Prism or MultiMC, use the `mods` folder of that instance.
@@ -65,6 +67,8 @@ MIT. Created by [werxsy](https://github.com/werxsy).
 
 Исходный код: https://github.com/werxsy/fabricated-specs
 
+Скачать: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fabricated-specs) · [GitHub Releases](https://github.com/werxsy/fabricated-specs/releases/latest)
+
 ### Требования
 
 - Minecraft 1.21.11
@@ -76,7 +80,7 @@ MIT. Created by [werxsy](https://github.com/werxsy).
 
 1. Установите **Fabric Loader** для Minecraft **1.21.11**.
 2. Скачайте **Fabric API** для 1.21.11 и положите в папку `mods`.
-3. Скачайте **Fabricated Specs** на [GitHub Releases](https://github.com/werxsy/fabricated-specs/releases/latest), CurseForge или Modrinth и положите jar в ту же папку `mods`.
+3. Скачайте **Fabricated Specs** на [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fabricated-specs) или [GitHub Releases](https://github.com/werxsy/fabricated-specs/releases/latest) и положите jar в ту же папку `mods`.
 4. Запустите игру.
 
 На Windows папка обычно находится по пути `%appdata%\.minecraft\mods`. Если играете через CurseForge, Prism или MultiMC — используйте папку `mods` соответствующего профиля.
